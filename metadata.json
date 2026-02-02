@@ -1,0 +1,8 @@
+
+{
+  "name": "MangaWord",
+  "description": "Explora historias originales y vive la mejor experiencia de lectura de manga en tu móvil.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
